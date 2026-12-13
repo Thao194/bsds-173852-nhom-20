@@ -1,0 +1,24 @@
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+.conda/
+
+# Environment & Secrets
+.env
+*.key
+*.pem
+
+# Raw dataset kept locally (see docs/04_REPRODUCIBILITY_PLAN_TEMPLATE.md)
+data/raw/*.csv
+data/raw/*.xlsx
+!data/raw/.gitkeep
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.tmp
