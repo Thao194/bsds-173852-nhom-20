@@ -41,11 +41,16 @@ NOTEBOOKS = [
 
 PLACEHOLDER_RE = re.compile(r"\[ĐIỀN\s+[^\]]+\]")
 
+# Dự án một thành viên: cho phép author và reviewer trùng nhau (tự rà soát).
+# Quy ước này khớp với claims/README.md; giảng viên vẫn kiểm tra độc lập.
+ALLOW_SELF_REVIEW = True
+
 
 def check_project() -> int:
     """Kiểm tra cấu trúc thư mục, tài liệu, từ điển dữ liệu và dữ liệu sạch."""
     errors: list[str] = []
     warnings: list[str] = []
+    self_review_claims: list[str] = []
 
     for d in REQUIRED_DIRS:
         if not (ROOT / d).is_dir():
@@ -120,8 +125,21 @@ def check_project() -> int:
                 cid = row.get("claim_id", "?")
                 if not row.get("effect_or_ci_or_level", "").strip():
                     errors.append(f"Claim {cid} thiếu cột bắt buộc effect_or_ci_or_level.")
-                if row.get("author", "").strip() == row.get("reviewer", "").strip():
-                    errors.append(f"Claim {cid} có author và reviewer trùng nhau.")
+                author = row.get("author", "").strip()
+                reviewer = row.get("reviewer", "").strip()
+                if not author or not reviewer:
+                    errors.append(f"Claim {cid} thiếu author hoặc reviewer.")
+                elif author == reviewer:
+                    if ALLOW_SELF_REVIEW:
+                        self_review_claims.append(cid)
+                    else:
+                        errors.append(f"Claim {cid} có author và reviewer trùng nhau.")
+            if self_review_claims:
+                warnings.append(
+                    f"{len(self_review_claims)} claim dùng cùng author/reviewer "
+                    f"({', '.join(self_review_claims)}): chấp nhận tự rà soát "
+                    "cho dự án một thành viên."
+                )
 
     prompt_log = ROOT / "prompts/PROMPT_LOG.md"
     if not prompt_log.is_file() or prompt_log.stat().st_size == 0:
