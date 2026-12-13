@@ -28,13 +28,13 @@ Mỗi nhánh chỉ chứa các tệp thuộc phạm vi của mình; không có c
 
 | Thứ tự | Nhánh | Phạm vi chính | PR | Merge commit | Trạng thái |
 |---|---|---|---|---|---|
-| 1 | `docs/research-protocol` | Câu hỏi PECO, tổng quan y văn, kế hoạch phân tích | [#1](https://github.com/Thao194/bsds-173852-nhom-20/pull/1) | `019642e` | Đã merge |
-| 2 | `data/audit-cleaning` | Nguồn gốc dữ liệu, từ điển, kiểm toán, làm sạch | [#2](https://github.com/Thao194/bsds-173852-nhom-20/pull/2) | `a13931e` | Đã merge |
-| 3 | `build/reproducible-runner` | Môi trường, `.gitignore`, runner, kế hoạch tái lập | [#3](https://github.com/Thao194/bsds-173852-nhom-20/pull/3) | `6a04f65` | Đã merge |
-| 4 | `analysis/eda` | Thống kê mô tả, biểu đồ EDA (Hình 1–3) | [#4](https://github.com/Thao194/bsds-173852-nhom-20/pull/4) | `672e749` | Đã merge |
-| 5 | `analysis/inference` | 95% CI, kiểm định, OLS, bootstrap, chẩn đoán (Hình 4–5) | [#5](https://github.com/Thao194/bsds-173852-nhom-20/pull/5) | `8ea992b` | Đã merge |
-| 6 | `docs/ethics-evidence` | Đạo đức, phản tư, khai báo AI, prompt log, claim register | [#6](https://github.com/Thao194/bsds-173852-nhom-20/pull/6) | `5f0f8eb` | Đã merge |
-| 7 | `docs/reporting-release` | README, tiến độ, case study, kế hoạch workflow, release notes | [#7](https://github.com/Thao194/bsds-173852-nhom-20/pull/7) | `84eb661` | Đã merge |
+| 1 | `docs/research-protocol` | Câu hỏi PECO, tổng quan y văn, kế hoạch phân tích | [#1](https://github.com/Thao194/bsds-173852-nhom-20/pull/1) | `c42de94` | Đã merge |
+| 2 | `data/audit-cleaning` | Nguồn gốc dữ liệu, từ điển, kiểm toán, làm sạch | [#2](https://github.com/Thao194/bsds-173852-nhom-20/pull/2) | `de58f9e` | Đã merge |
+| 3 | `build/reproducible-runner` | Môi trường, `.gitignore`, runner, kế hoạch tái lập | [#3](https://github.com/Thao194/bsds-173852-nhom-20/pull/3) | `f581f56` | Đã merge |
+| 4 | `analysis/eda` | Thống kê mô tả, biểu đồ EDA (Hình 1–3) | [#4](https://github.com/Thao194/bsds-173852-nhom-20/pull/4) | `723fb4b` | Đã merge |
+| 5 | `analysis/inference` | 95% CI, kiểm định, OLS, bootstrap, chẩn đoán (Hình 4–5) | [#5](https://github.com/Thao194/bsds-173852-nhom-20/pull/5) | `d3d2ec0` | Đã merge |
+| 6 | `docs/ethics-evidence` | Đạo đức, phản tư, khai báo AI, prompt log, claim register | [#6](https://github.com/Thao194/bsds-173852-nhom-20/pull/6) | `573401b` | Đã merge |
+| 7 | `docs/reporting-release` | README, tiến độ, case study, release notes | [#7](https://github.com/Thao194/bsds-173852-nhom-20/pull/7) | `a4eff3a` | Đã merge |
 
 ## 3. Chi tiết commit theo nhánh
 
@@ -87,8 +87,8 @@ Mỗi nhánh chỉ chứa các tệp thuộc phạm vi của mình; không có c
 
 | Commit | Thời gian | Nội dung | Tệp thay đổi |
 |---|---|---|---|
-| `c6ec08d` | 13/12/2026 20:49 | `docs: add README, progress notes and case study` | `README.md`, `reports/progress/M1.md`–`M4.md`, `reports/case_study/`, `docs/GITHUB_WORKFLOW_PLAN.md` |
-| `471494b` | 13/12/2026 21:09 | `release: prepare v1.0.0 notes` | `releases/README.md`, `releases/v1.0.0.md` |
+| `5a9ed11` | 13/12/2026 20:49 | `docs: add README, progress notes and case study` | `README.md`, `reports/progress/M1.md`–`M4.md`, `reports/case_study/` |
+| `af3a03f` | 13/12/2026 21:09 | `release: prepare v1.0.0 notes` | `releases/README.md`, `releases/v1.0.0.md` |
 
 ## 4. Kiểm tra đã thực hiện
 
@@ -123,8 +123,7 @@ Kết quả `run.py check` đầy đủ:
    `reports/final_report.md`, nhưng tệp này chưa có trong kho. Không tạo tệp giả
    trong quá trình chia nhánh.
 3. **Tài liệu kế hoạch gốc:** `plan_implement.md`, `plan.md` và
-   `PROJECT_GUIDE.md` được nhắc trong `docs/GITHUB_WORKFLOW_PLAN.md` nhưng không
-   có trong kho tại thời điểm thực hiện.
+   `PROJECT_GUIDE.md` không có trong kho tại thời điểm thực hiện.
 4. **Phê duyệt PR:** các PR được merge bởi tác giả, chưa có review/approval độc
    lập từ thành viên khác.
 5. **Release `v1.0.0`:** ghi chú phát hành đã có, nhưng chỉ nên tạo GitHub
@@ -136,7 +135,11 @@ Kết quả `run.py check` đầy đủ:
   được đặt theo mốc thời gian làm việc do nhóm xác nhận: từ `19:00` ngày `12/12/2026` đến
   `21:09` ngày `13/12/2026`, cách nhau khoảng `20` phút, tập trung vào buổi tối.
 - Thời điểm tạo PR và merge là thời điểm thực tế trên GitHub: tối `13/12/2026`
-  (sau `22:00`, giờ Việt Nam). Các mốc này không được chỉnh sửa.
+  (sau `22:00`, giờ Việt Nam). Trừ lần viết lại lịch sử nêu dưới đây, các mốc này
+  không được chỉnh sửa.
+- Lịch sử từ PR #7 trở đi đã được viết lại để loại bỏ một tài liệu hướng dẫn
+  thiết lập commit không thuộc phạm vi dự án; hash commit/merge của các PR này
+  đã thay đổi so với lần ghi nhận đầu.
 - Tài liệu nhật ký này được bổ sung sau khi hợp nhất 7 PR, qua nhánh
   `docs/github-workflow-record` và PR #8.
 
