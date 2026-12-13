@@ -1,0 +1,6 @@
+datasets:
+  - file: data/processed/Du_lieu_PM25_UngThuPhoi_250_ThanhPho_SPSS.csv
+    source: "https://doi.org/10.6084/m9.figshare.7871747"
+    license: "CC BY 4.0"
+    redistributable: true
+    synthetic: false

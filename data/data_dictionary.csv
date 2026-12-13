@@ -1,0 +1,23 @@
+file,column,description,type,unit,valid_range
+data/processed/Du_lieu_PM25_UngThuPhoi_250_ThanhPho_SPSS.csv,city_id,Ma dinh danh duy nhat cua tung khu vuc do thi trong bo du lieu,integer,id,1..250
+data/processed/Du_lieu_PM25_UngThuPhoi_250_ThanhPho_SPSS.csv,city,Ten khu vuc do thi hoac thanh pho trung tam,string,text,non-empty
+data/processed/Du_lieu_PM25_UngThuPhoi_250_ThanhPho_SPSS.csv,lat,Vi do dia ly cua tam khu vuc do thi,float,degrees,-90..90
+data/processed/Du_lieu_PM25_UngThuPhoi_250_ThanhPho_SPSS.csv,lon,Kinh do dia ly cua tam khu vuc do thi,float,degrees,-180..180
+data/processed/Du_lieu_PM25_UngThuPhoi_250_ThanhPho_SPSS.csv,iso3c,Ma quoc gia 3 ky tu theo chuan quoc te ISO 3166-1 alpha-3,string,code,3-letter ISO
+data/processed/Du_lieu_PM25_UngThuPhoi_250_ThanhPho_SPSS.csv,country,Ten quoc gia hoac vung lanh tho chu quan,string,text,non-empty
+data/processed/Du_lieu_PM25_UngThuPhoi_250_ThanhPho_SPSS.csv,gbd_region,Phan vung dia ly theo phan loai Ganh nang Benh tat Toan cau (GBD),string,category,21 GBD regions
+data/processed/Du_lieu_PM25_UngThuPhoi_250_ThanhPho_SPSS.csv,gbd_superregion,Sieu vung dia ly - kinh te theo phan loai GBD,string,category,7 GBD super-regions
+data/processed/Du_lieu_PM25_UngThuPhoi_250_ThanhPho_SPSS.csv,pop_2016,Dan so uoc tinh cua khu vuc do thi nam 2016,integer,persons,> 0
+data/processed/Du_lieu_PM25_UngThuPhoi_250_ThanhPho_SPSS.csv,pm25_ugm3,Nong do bui min PM2.5 trung binh nam co trong so dan so,float,ug/m3,> 0
+data/processed/Du_lieu_PM25_UngThuPhoi_250_ThanhPho_SPSS.csv,pm_deaths_total,Tong so ca tu vong som do moi nguyen nhan quy cho PM2.5,float,deaths,>= 0
+data/processed/Du_lieu_PM25_UngThuPhoi_250_ThanhPho_SPSS.csv,pm_deaths_low95,Can duoi khoang tin cay 95% (phan vi 2.5%) cua tong so ca tu vong do PM2.5,float,deaths,>= 0
+data/processed/Du_lieu_PM25_UngThuPhoi_250_ThanhPho_SPSS.csv,pm_deaths_high95,Can tren khoang tin cay 95% (phan vi 97.5%) cua tong so ca tu vong do PM2.5,float,deaths,>= 0
+data/processed/Du_lieu_PM25_UngThuPhoi_250_ThanhPho_SPSS.csv,pct_ihd,Ty trong ca tu vong do benh tim thieu mau cuc bo trong tong tu vong do PM2.5,float,proportion,0..1
+data/processed/Du_lieu_PM25_UngThuPhoi_250_ThanhPho_SPSS.csv,pct_stroke,Ty trong ca tu vong do dot quy trong tong tu vong do PM2.5,float,proportion,0..1
+data/processed/Du_lieu_PM25_UngThuPhoi_250_ThanhPho_SPSS.csv,pct_copd,Ty trong ca tu vong do benh phoi tac nghen man tinh trong tong tu vong do PM2.5,float,proportion,0..1
+data/processed/Du_lieu_PM25_UngThuPhoi_250_ThanhPho_SPSS.csv,pct_lc,Ty trong ca tu vong do ung thu phoi trong tong tu vong do PM2.5,float,proportion,0..1
+data/processed/Du_lieu_PM25_UngThuPhoi_250_ThanhPho_SPSS.csv,pct_lri,Ty trong ca tu vong do nhiem trung ho hap duoi trong tong tu vong do PM2.5,float,proportion,0..1
+data/processed/Du_lieu_PM25_UngThuPhoi_250_ThanhPho_SPSS.csv,pm25_per10,Nong do PM2.5 chuan hoa theo moi bac tang 10 ug/m3 (pm25_ugm3 / 10),float,10 ug/m3,> 0
+data/processed/Du_lieu_PM25_UngThuPhoi_250_ThanhPho_SPSS.csv,lc_deaths,So ca tu vong som do ung thu phoi quy cho PM2.5 (pm_deaths_total * pct_lc),float,deaths,>= 0
+data/processed/Du_lieu_PM25_UngThuPhoi_250_ThanhPho_SPSS.csv,lc_rate_100k,Ti suat tu vong ung thu phoi do PM2.5 tren 100.000 dan ((lc_deaths / pop_2016) * 100000),float,deaths/100k,>= 0
+data/processed/Du_lieu_PM25_UngThuPhoi_250_ThanhPho_SPSS.csv,region_code,Ma so phan nhom 7 sieu vung GBD phuc vu phan tich phan tang SPSS,integer,code,1..7
