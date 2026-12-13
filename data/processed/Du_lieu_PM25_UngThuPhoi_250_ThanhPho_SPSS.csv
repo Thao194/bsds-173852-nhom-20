@@ -1,0 +1,251 @@
+city_id,city,country,iso3c,gbd_region,gbd_superregion,lat,lon,pop_2016,pm25_ugm3,pm25_per10,pm_deaths_total,pm_deaths_low95,pm_deaths_high95,pct_lc,lc_deaths,lc_rate_100k,pct_copd,pct_ihd,pct_stroke,pct_lri,region_code
+11,San Francisco,United States,USA,HI North America,High-income,37.74000775,-122.4599777,4551520,11,1.1,1500,550,2700,0.11,165.0,3.625,0.18,0.5,0.12,0.09,2
+15,Los Angeles,United States,USA,HI North America,High-income,33.98997825,-118.1799805,14103982,13,1.3,5170,2060,8960,0.12,620.4,4.399,0.18,0.49,0.12,0.1,2
+23,San Diego,United States,USA,HI North America,High-income,32.82002382,-117.1799899,3729771,12,1.2,1040,380,1880,0.09,93.6,2.51,0.18,0.51,0.12,0.09,2
+79,Las Vegas,United States,USA,HI North America,High-income,36.20999778,-115.2200061,2053748,10,1.0,600,200,1130,0.1,60.0,2.921,0.17,0.52,0.12,0.08,2
+84,Phoenix,United States,USA,HI North America,High-income,33.53997988,-112.0699917,3485355,10,1.0,1010,340,1900,0.1,101.0,2.898,0.17,0.52,0.12,0.08,2
+93,Guadalajara,Mexico,MEX,Central Latin America,Latin America and Caribbean,20.67001609,-103.3300342,4590336,20,2.0,870,400,1400,0.04,34.8,0.758,0.19,0.52,0.12,0.12,3
+122,Leon,Mexico,MEX,Central Latin America,Latin America and Caribbean,21.1499868,-101.7000304,1482344,21,2.1,290,140,460,0.04,11.6,0.783,0.2,0.52,0.12,0.13,3
+125,Acapulco,Mexico,MEX,Central Latin America,Latin America and Caribbean,16.84999086,-99.91597905,715338,17,1.7,130,50,210,0.03,3.9,0.545,0.19,0.53,0.12,0.12,3
+129,Torreon,Mexico,MEX,Central Latin America,Latin America and Caribbean,25.57005292,-103.4200029,1021892,20,2.0,200,90,310,0.04,8.0,0.783,0.19,0.52,0.12,0.13,3
+145,Ciudad Juarez,Mexico,MEX,Central Latin America,Latin America and Caribbean,31.69037701,-106.4900481,1849446,18,1.8,410,170,700,0.06,24.6,1.33,0.19,0.52,0.12,0.11,3
+146,San Luis Potosi,Mexico,MEX,Central Latin America,Latin America and Caribbean,22.16997622,-100.9999956,1057093,18,1.8,190,80,310,0.04,7.6,0.719,0.19,0.53,0.12,0.12,3
+147,Seattle,United States,USA,HI North America,High-income,47.57000205,-122.339985,2473072,8,0.8,620,180,1230,0.09,55.8,2.256,0.17,0.55,0.12,0.08,2
+157,Mexico City,Mexico,MEX,Central Latin America,Latin America and Caribbean,19.44244244,-99.1309882,19916865,24,2.4,4180,2040,6490,0.04,167.2,0.839,0.2,0.51,0.12,0.13,3
+178,Puebla,Mexico,MEX,Central Latin America,Latin America and Caribbean,19.04995994,-98.20003727,2065284,23,2.3,420,200,660,0.04,16.8,0.813,0.2,0.51,0.12,0.13,3
+179,Saltillo,Mexico,MEX,Central Latin America,Latin America and Caribbean,25.41995872,-101.0049823,771093,17,1.7,140,60,220,0.03,4.2,0.545,0.19,0.53,0.13,0.12,3
+202,Monterrey,Mexico,MEX,Central Latin America,Latin America and Caribbean,25.66999514,-100.3299848,4229090,23,2.3,860,410,1350,0.04,34.4,0.813,0.2,0.51,0.12,0.13,3
+224,Tampico,Mexico,MEX,Central Latin America,Latin America and Caribbean,22.30001996,-97.87000574,762111,22,2.2,150,70,240,0.04,6.0,0.787,0.2,0.51,0.12,0.13,3
+249,Tuxtla Gutierrez,Mexico,MEX,Central Latin America,Latin America and Caribbean,16.74999697,-93.1500096,576040,26,2.6,120,60,190,0.04,4.8,0.833,0.2,0.5,0.12,0.13,3
+251,San Antonio,United States,USA,HI North America,High-income,29.48733319,-98.50730534,1339051,9,0.9,360,110,700,0.09,32.4,2.42,0.17,0.54,0.12,0.08,2
+272,Denver,United States,USA,HI North America,High-income,39.73918805,-104.984016,1970671,8,0.8,510,150,1010,0.09,45.9,2.329,0.17,0.54,0.12,0.08,2
+285,Guatemala,Guatemala,GTM,Central Latin America,Latin America and Caribbean,14.62113466,-90.52696558,2237892,32,3.2,580,340,840,0.02,11.6,0.518,0.07,0.31,0.11,0.49,3
+300,Houston,United States,USA,HI North America,High-income,29.81997438,-95.33997929,4699047,9,0.9,1340,440,2540,0.1,134.0,2.852,0.17,0.53,0.12,0.08,2
+310,Dallas,United States,USA,HI North America,High-income,32.82002382,-96.84001693,4939996,10,1.0,1490,510,2760,0.1,149.0,3.016,0.18,0.52,0.12,0.08,2
+334,Merida,Mexico,MEX,Central Latin America,Latin America and Caribbean,20.96663881,-89.61663355,949805,16,1.6,160,70,270,0.03,4.8,0.505,0.19,0.54,0.13,0.12,3
+344,Calgary,Canada,CAN,HI North America,High-income,51.08299176,-114.0799982,1153260,8,0.8,240,70,470,0.11,26.4,2.289,0.15,0.52,0.13,0.08,2
+365,San Jose,Costa Rica,CRI,Central Latin America,Latin America and Caribbean,9.93501243,-84.08405135,1659721,22,2.2,310,150,490,0.05,15.5,0.934,0.21,0.54,0.12,0.08,3
+368,Cancun,Mexico,MEX,Central Latin America,Latin America and Caribbean,21.16995974,-86.83000777,688570,13,1.3,100,40,180,0.03,3.0,0.436,0.18,0.56,0.13,0.11,3
+386,Kansas City,United States,USA,HI North America,High-income,39.10708851,-94.60409422,1085297,9,0.9,310,100,590,0.1,31.0,2.856,0.17,0.53,0.12,0.08,2
+494,Lima,Peru,PER,Andean Latin America,Latin America and Caribbean,-12.04801268,-77.05006209,7942763,46,4.6,2450,1570,3380,0.05,122.5,1.542,0.1,0.25,0.09,0.51,3
+513,Miami,United States,USA,HI North America,High-income,25.7876107,-80.22410608,5454147,8,0.8,1350,380,2690,0.09,121.5,2.228,0.17,0.55,0.13,0.07,2
+520,Marietta,United States,USA,HI North America,High-income,33.95561342,-84.54324813,1948299,10,1.0,580,200,1080,0.1,58.0,2.977,0.17,0.52,0.12,0.08,2
+522,Minneapolis,United States,USA,HI North America,High-income,44.97997927,-93.25178634,1567483,9,0.9,450,150,840,0.1,45.0,2.871,0.17,0.53,0.12,0.08,2
+532,Orlando,United States,USA,HI North America,High-income,28.50997683,-81.38003036,1533552,9,0.9,410,130,800,0.09,36.9,2.406,0.17,0.54,0.12,0.08,2
+575,Bogota,Colombia,COL,Central Latin America,Latin America and Caribbean,4.596423563,-74.08334396,2806174,20,2.0,590,270,940,0.05,29.5,1.051,0.22,0.5,0.12,0.1,3
+577,Barranquilla,Colombia,COL,Central Latin America,Latin America and Caribbean,10.95998863,-74.79996688,1427892,26,2.6,340,170,530,0.06,20.4,1.429,0.23,0.48,0.12,0.11,3
+587,Chicago,United States,USA,HI North America,High-income,41.82999066,-87.75005497,7734069,12,1.2,2610,980,4640,0.11,287.1,3.712,0.18,0.5,0.12,0.09,2
+653,Charlotte,United States,USA,HI North America,High-income,35.20499453,-80.83003809,390788,10,1.0,110,40,210,0.1,11.0,2.815,0.17,0.52,0.12,0.08,2
+666,Maracaibo,Venezuela,VEN,Central Latin America,Latin America and Caribbean,10.72997683,-71.65997766,1245202,40,4.0,390,210,580,0.08,31.2,2.506,0.12,0.53,0.15,0.13,3
+675,Columbus,United States,USA,HI North America,High-income,39.97997438,-82.9900096,1069835,12,1.2,380,140,660,0.11,41.8,3.907,0.18,0.49,0.12,0.09,2
+688,Port-au-Prince,Haiti,HTI,Caribbean,Latin America and Caribbean,18.5410246,-72.33603459,2359357,31,3.1,1110,540,1710,0.03,33.3,1.411,0.07,0.44,0.24,0.21,3
+714,Detroit,United States,USA,HI North America,High-income,42.32996014,-83.08005579,3084986,12,1.2,1040,400,1830,0.12,124.8,4.045,0.18,0.49,0.12,0.09,2
+726,Cleveland,United States,USA,HI North America,High-income,41.4699868,-81.69499821,1053782,11,1.1,330,120,610,0.11,36.3,3.445,0.18,0.51,0.12,0.09,2
+748,Santo Domingo,Dominican Republic,DOM,Caribbean,Latin America and Caribbean,18.47007285,-69.90008508,3101658,35,3.5,960,480,1490,0.04,38.4,1.238,0.07,0.55,0.2,0.13,3
+772,Virginia Beach,United States,USA,HI North America,High-income,36.85321433,-75.97831873,796491,10,1.0,240,80,450,0.1,24.0,3.013,0.18,0.52,0.12,0.09,2
+780,"Washington, D.C.",United States,USA,HI North America,High-income,38.89954938,-77.00941858,3513121,11,1.1,1170,430,2090,0.11,128.7,3.663,0.18,0.5,0.12,0.09,2
+781,Caracas,Venezuela,VEN,Central Latin America,Latin America and Caribbean,10.50099855,-66.91703719,1819188,31,3.1,520,270,790,0.08,41.6,2.287,0.11,0.54,0.15,0.12,3
+801,Toronto,Canada,CAN,HI North America,High-income,43.69997988,-79.42002079,5321353,10,1.0,1240,410,2340,0.12,148.8,2.796,0.15,0.51,0.13,0.09,2
+803,Baltimore,United States,USA,HI North America,High-income,39.29999005,-76.61998499,1343241,11,1.1,440,160,800,0.11,48.4,3.603,0.18,0.5,0.12,0.09,2
+826,Philadelphia,United States,USA,HI North America,High-income,39.99997316,-75.16999597,3826023,12,1.2,1300,490,2310,0.11,143.0,3.738,0.18,0.5,0.12,0.09,2
+852,Santiago,Chile,CHL,HI Southern Latin America,High-income,-33.45001382,-70.66704085,4338970,32,3.2,1400,740,2110,0.09,126.0,2.904,0.16,0.34,0.2,0.2,2
+864,New York,United States,USA,HI North America,High-income,40.74997906,-73.98001693,15121301,12,1.2,5120,1920,9100,0.11,563.2,3.725,0.18,0.5,0.12,0.09,2
+931,Montreal,Canada,CAN,HI North America,High-income,45.49999921,-73.58329696,3001554,10,1.0,710,240,1340,0.13,92.3,3.075,0.15,0.5,0.13,0.09,2
+932,Boston,United States,USA,HI North America,High-income,42.32996014,-71.07001367,2116970,10,1.0,620,210,1160,0.1,62.0,2.929,0.17,0.52,0.12,0.08,2
+949,Cordoba,Argentina,ARG,HI Southern Latin America,High-income,-31.39995807,-64.18229456,734947,14,1.4,250,100,430,0.06,15.0,2.041,0.16,0.44,0.13,0.22,2
+1014,Buenos Aires,Argentina,ARG,HI Southern Latin America,High-income,-34.60250161,-58.39753137,11744807,17,1.7,4490,1910,7500,0.06,269.4,2.294,0.16,0.42,0.12,0.23,2
+1084,Goiania,Brazil,BRA,Tropical Latin America,Latin America and Caribbean,-16.72002724,-49.30002466,1874995,13,1.3,460,170,810,0.04,18.4,0.981,0.16,0.45,0.19,0.16,3
+1145,Curitiba,Brazil,BRA,Tropical Latin America,Latin America and Caribbean,-25.420013,-49.3199976,2665427,17,1.7,760,320,1260,0.05,38.0,1.426,0.17,0.42,0.19,0.17,3
+1190,Campinas,Brazil,BRA,Tropical Latin America,Latin America and Caribbean,-22.90001178,-47.10002975,1738347,20,2.0,550,250,880,0.05,27.5,1.582,0.17,0.41,0.18,0.18,3
+1204,Sao Paulo,Brazil,BRA,Tropical Latin America,Latin America and Caribbean,-23.55867959,-46.62501998,19923281,21,2.1,6400,2980,10200,0.05,320.0,1.606,0.18,0.41,0.18,0.18,3
+1209,Sao Luis,Brazil,BRA,Tropical Latin America,Latin America and Caribbean,-2.515984681,-44.26599085,1225718,10,1.0,250,80,470,0.04,10.0,0.816,0.16,0.47,0.2,0.14,3
+1244,Belo Horizonte,Brazil,BRA,Tropical Latin America,Latin America and Caribbean,-19.91502602,-43.91500452,4107201,12,1.2,960,340,1720,0.04,38.4,0.935,0.16,0.45,0.19,0.15,3
+1262,Rio de Janeiro,Brazil,BRA,Tropical Latin America,Latin America and Caribbean,-22.92502317,-43.22502079,9821639,17,1.7,2810,1190,4670,0.05,140.5,1.431,0.17,0.42,0.19,0.17,3
+1272,Niteroi,Brazil,BRA,Tropical Latin America,Latin America and Caribbean,-22.90001178,-43.09998967,1618111,18,1.8,480,210,790,0.05,24.0,1.483,0.17,0.42,0.18,0.18,3
+1302,Vitiria,Brazil,BRA,Tropical Latin America,Latin America and Caribbean,-20.32399331,-40.36599634,1465180,12,1.2,330,120,600,0.04,13.2,0.901,0.16,0.46,0.19,0.15,3
+1308,Fortaleza,Brazil,BRA,Tropical Latin America,Latin America and Caribbean,-3.750017884,-38.57998132,3125006,8,0.8,520,130,1070,0.03,15.6,0.499,0.15,0.5,0.2,0.12,3
+1322,Salvador,Brazil,BRA,Tropical Latin America,Latin America and Caribbean,-12.9699719,-38.47998743,3025480,9,0.9,560,160,1100,0.03,16.8,0.555,0.15,0.48,0.2,0.13,3
+1438,Lisbon,Portugal,PRT,HI Western Europe,High-income,38.72272288,-9.144866305,1729887,11,1.1,640,210,1230,0.06,38.4,2.22,0.17,0.36,0.25,0.16,2
+1440,Bamako,Mali,MLI,Western sub-saharan Africa,Sub-Saharan Africa,12.65001467,-8.000039105,2513197,85,8.5,830,550,1120,0.02,16.6,0.661,0.11,0.25,0.16,0.45,7
+1456,Marrakesh,Morocco,MAR,North Africa and Middle East,North Africa and Middle East,31.6299931,-7.999987428,911842,30,3.0,360,180,540,0.05,18.0,1.974,0.08,0.62,0.15,0.11,4
+1457,Porto,Portugal,PRT,HI Western Europe,High-income,41.15000633,-8.620001263,1027346,11,1.1,370,120,720,0.06,22.2,2.161,0.17,0.36,0.25,0.16,2
+1464,Casablanca,Morocco,MAR,North Africa and Middle East,North Africa and Middle East,33.59997622,-7.616367433,3862890,24,2.4,1360,640,2120,0.04,54.4,1.408,0.08,0.63,0.15,0.1,4
+1482,Rabat,Morocco,MAR,North Africa and Middle East,North Africa and Middle East,34.02529909,-6.83613082,1379184,22,2.2,470,220,740,0.04,18.8,1.363,0.07,0.64,0.15,0.1,4
+1534,Dublin,Ireland,IRL,HI Western Europe,High-income,53.33306114,-6.248905682,1091672,11,1.1,270,100,500,0.09,24.3,2.226,0.18,0.5,0.11,0.11,2
+1543,Fez,Morocco,MAR,North Africa and Middle East,North Africa and Middle East,34.05459963,-5.000377239,971076,26,2.6,360,180,550,0.04,14.4,1.483,0.08,0.63,0.15,0.1,4
+1577,Madrid,Kingdom of Spain,ESP,HI Western Europe,High-income,40.40002626,-3.683351686,3616765,11,1.1,1020,370,1870,0.1,102.0,2.82,0.26,0.41,0.15,0.08,2
+1582,Glasgow,United Kingdom,GBR,HI Western Europe,High-income,55.87440472,-4.250707236,960482,14,1.4,380,150,670,0.11,41.8,4.352,0.2,0.36,0.14,0.18,2
+1621,Manchester,United Kingdom,GBR,HI Western Europe,High-income,53.50041526,-2.247987103,3793430,13,1.3,1480,570,2640,0.11,162.8,4.292,0.2,0.37,0.14,0.18,2
+1664,Ouagadougou,Burkina Faso,BFA,Western sub-saharan Africa,Sub-Saharan Africa,12.37031598,-1.524723756,1877138,131,13.1,1050,760,1340,0.01,10.5,0.559,0.04,0.18,0.09,0.67,7
+1665,Birmingham,United Kingdom,GBR,HI Western Europe,High-income,52.47497398,-1.919996787,2473267,13,1.3,950,360,1700,0.11,104.5,4.225,0.2,0.37,0.14,0.18,2
+1680,Leeds,United Kingdom,GBR,HI Western Europe,High-income,53.83000755,-1.580017539,1613136,13,1.3,620,240,1110,0.11,68.2,4.228,0.2,0.37,0.14,0.18,2
+1756,Accra,Ghana,GHA,Western sub-saharan Africa,Sub-Saharan Africa,5.550034606,-0.21671574,3429861,49,4.9,1320,810,1850,0.02,26.4,0.77,0.06,0.27,0.21,0.44,7
+1760,Valencia,Kingdom of Spain,ESP,HI Western Europe,High-income,39.48501752,-0.400012046,1002534,11,1.1,290,100,520,0.1,29.0,2.893,0.26,0.41,0.15,0.08,2
+1761,London,United Kingdom,GBR,HI Western Europe,High-income,51.49999473,-0.116721844,9654772,15,1.5,4100,1670,7070,0.12,492.0,5.096,0.2,0.36,0.13,0.19,2
+1892,Paris,French Republic,FRA,HI Western Europe,High-income,48.86669293,2.333335326,9884335,16,1.6,2950,1260,5010,0.15,442.5,4.477,0.14,0.4,0.15,0.15,2
+1895,Barcelona,Kingdom of Spain,ESP,HI Western Europe,High-income,41.38329958,2.183370319,3411988,12,1.2,1030,390,1840,0.1,103.0,3.019,0.26,0.4,0.15,0.09,2
+1926,Algiers,Algeria,DZA,North Africa and Middle East,North Africa and Middle East,36.7630648,3.05055253,4304896,38,3.8,1310,680,1990,0.03,39.3,0.913,0.08,0.6,0.17,0.13,4
+1960,Lagos,Nigeria,NGA,Western sub-saharan Africa,Sub-Saharan Africa,6.443261653,3.391531071,10059314,66,6.6,3120,2220,4050,0.01,31.2,0.31,0.04,0.16,0.09,0.69,7
+1965,Rotterdam,Kingdom of the Netherlands,NLD,HI Western Europe,High-income,51.9199691,4.479974323,2410059,17,1.7,920,400,1550,0.16,147.2,6.108,0.22,0.32,0.14,0.16,2
+1987,Haarlem,Kingdom of the Netherlands,NLD,HI Western Europe,High-income,52.38043194,4.629991006,283659,16,1.6,110,50,180,0.16,17.6,6.205,0.22,0.32,0.14,0.16,2
+2020,Ibadan,Nigeria,NGA,Western sub-saharan Africa,Sub-Saharan Africa,7.380026264,3.929982054,2013878,73,7.3,650,470,840,0.01,6.5,0.323,0.04,0.16,0.09,0.7,7
+2114,Cologne,Germany,DEU,HI Western Europe,High-income,50.93000368,6.950004434,5746737,17,1.7,2850,1250,4730,0.11,313.5,5.455,0.15,0.54,0.12,0.08,2
+2236,Turin,Italy,ITA,HI Western Europe,High-income,45.07038719,7.669960489,1266711,22,2.2,610,290,970,0.15,91.5,7.223,0.18,0.45,0.16,0.06,2
+2304,Orlu,Nigeria,NGA,Western sub-saharan Africa,Sub-Saharan Africa,5.783715433,7.033306843,3642730,56,5.6,1040,730,1370,0.01,10.4,0.286,0.04,0.17,0.09,0.69,7
+2327,Port Harcourt,Nigeria,NGA,Western sub-saharan Africa,Sub-Saharan Africa,4.810002257,7.010000772,1717081,44,4.4,440,290,590,0.01,4.4,0.256,0.04,0.18,0.09,0.68,7
+2347,Stuttgart,Germany,DEU,HI Western Europe,High-income,48.77997988,9.199996296,851016,16,1.6,410,180,690,0.11,45.1,5.3,0.15,0.55,0.12,0.08,2
+2350,Milan,Italy,ITA,HI Western Europe,High-income,45.4699752,9.20500891,3962580,24,2.4,1980,960,3150,0.15,297.0,7.495,0.18,0.45,0.16,0.06,2
+2516,Kano,Nigeria,NGA,Western sub-saharan Africa,Sub-Saharan Africa,11.99997683,8.5200378,3358111,365,36.5,1680,1290,2050,0.02,33.6,1.001,0.05,0.15,0.09,0.7,7
+2640,Berlin,Germany,DEU,HI Western Europe,High-income,52.52181866,13.40154862,2491192,16,1.6,1200,510,2010,0.11,132.0,5.299,0.15,0.55,0.12,0.08,2
+2642,Douala,Cameroon,CMR,Western sub-saharan Africa,Sub-Saharan Africa,4.060409769,9.709991006,509959,137,13.7,340,240,440,0.03,10.2,2.0,0.08,0.17,0.13,0.59,7
+2686,Rome,Italy,ITA,HI Western Europe,High-income,41.89595563,12.48325842,2727158,15,1.5,1070,450,1840,0.13,139.1,5.101,0.17,0.48,0.16,0.05,2
+2724,Prague,Czech Republic,CZE,Central Europe,"Central Europe, Eastern Europe, and Central Asia",50.08333701,14.46597978,912286,19,1.9,550,250,890,0.09,49.5,5.426,0.08,0.61,0.14,0.07,1
+2768,Stockholm,Sweden,SWE,HI Western Europe,High-income,59.35075995,18.09733473,1161079,5,0.5,150,0,460,0.04,6.0,0.517,0.1,0.63,0.17,0.06,2
+2775,Naples,Italy,ITA,HI Western Europe,High-income,40.84002525,14.24501135,3615605,17,1.7,1530,670,2570,0.14,214.2,5.924,0.17,0.47,0.16,0.05,2
+2813,Vienna,Austria,AUT,HI Western Europe,High-income,48.20001528,16.36663896,1461224,20,2.0,620,290,990,0.12,74.4,5.092,0.15,0.61,0.09,0.03,2
+2834,Luanda,Angola,AGO,Central sub-saharan Africa,Sub-Saharan Africa,-8.838286114,13.23442704,4245377,49,4.9,1220,750,1720,0.02,24.4,0.575,0.08,0.24,0.16,0.5,7
+2908,Katowice,Poland,POL,Central Europe,"Central Europe, Eastern Europe, and Central Asia",50.26038047,19.02001705,1188774,35,3.5,920,490,1390,0.14,128.8,10.835,0.09,0.54,0.15,0.09,1
+2949,Budapest,Hungary,HUN,Central Europe,"Central Europe, Eastern Europe, and Central Asia",47.50000633,19.08332068,1671378,29,2.9,1600,800,2480,0.13,208.0,12.445,0.12,0.57,0.16,0.02,1
+2970,Kinshasa,Congo (Kinshasa),COD,Central sub-saharan Africa,Sub-Saharan Africa,-4.329724102,15.31497188,6104719,86,8.6,2800,1870,3790,0.02,56.0,0.917,0.09,0.24,0.18,0.47,7
+2976,Warsaw,Poland,POL,Central Europe,"Central Europe, Eastern Europe, and Central Asia",52.25000063,20.99999955,1615479,32,3.2,1200,630,1830,0.13,156.0,9.657,0.09,0.54,0.15,0.08,1
+3027,Belgrade,Republic of Serbia,SRB,Central Europe,"Central Europe, Eastern Europe, and Central Asia",44.81864545,20.46799068,718314,23,2.3,520,240,850,0.11,57.2,7.963,0.09,0.48,0.28,0.03,1
+3147,St. Petersburg,Russia,RUS,Eastern Europe,"Central Europe, Eastern Europe, and Central Asia",59.93901451,30.31602006,4182696,11,1.1,3010,1050,5510,0.03,90.3,2.159,0.04,0.66,0.24,0.03,1
+3165,Athens,Greece,GRC,HI Western Europe,High-income,37.98332623,23.73332108,3033714,13,1.3,1690,650,3030,0.08,135.2,4.457,0.14,0.54,0.19,0.05,2
+3189,Bucharest,Romania,ROU,Central Europe,"Central Europe, Eastern Europe, and Central Asia",44.4333718,26.09994665,1705084,25,2.5,1650,770,2640,0.07,115.5,6.774,0.07,0.52,0.28,0.06,1
+3250,Kiev,Ukraine,UKR,Eastern Europe,"Central Europe, Eastern Europe, and Central Asia",50.43336733,30.51662797,1537761,25,2.5,1920,880,3040,0.03,57.6,3.746,0.04,0.75,0.16,0.02,1
+3298,Istanbul,Turkey,TUR,North Africa and Middle East,North Africa and Middle East,41.10499615,29.01000159,12609586,41,4.1,4430,2440,6600,0.15,664.5,5.27,0.2,0.47,0.13,0.06,4
+3324,Bursa,Turkey,TUR,North Africa and Middle East,North Africa and Middle East,40.1999868,29.06999792,621753,34,3.4,200,100,300,0.14,28.0,4.503,0.19,0.48,0.13,0.06,4
+3403,Johannesburg,South Africa,ZAF,Southern sub-saharan Africa,Sub-Saharan Africa,-26.17004474,28.03000972,11553556,55,5.5,5640,3580,7840,0.06,338.4,2.929,0.14,0.26,0.15,0.38,7
+3409,Moscow,Russia,RUS,Eastern Europe,"Central Europe, Eastern Europe, and Central Asia",55.75216412,37.61552283,13662473,23,2.3,13730,6200,22090,0.04,549.2,4.02,0.04,0.63,0.25,0.05,1
+3476,Alexandria,Egypt,EGY,North Africa and Middle East,North Africa and Middle East,31.20001935,29.94999589,4761178,118,11.8,3410,2170,4950,0.02,68.2,1.432,0.09,0.57,0.17,0.14,4
+3493,Zaporizhzhya,Ukraine,UKR,Eastern Europe,"Central Europe, Eastern Europe, and Central Asia",47.85729718,35.17680863,458014,23,2.3,550,250,880,0.03,16.5,3.603,0.04,0.76,0.16,0.02,1
+3522,Ankara,Turkey,TUR,North Africa and Middle East,North Africa and Middle East,39.92723859,32.86439164,1933697,48,4.8,720,410,1060,0.15,108.0,5.585,0.2,0.46,0.13,0.06,4
+3560,Cairo,Egypt,EGY,North Africa and Middle East,North Africa and Middle East,30.04996035,31.24996822,34159430,139,13.9,25480,16540,36970,0.02,509.6,1.492,0.09,0.56,0.17,0.14,4
+3583,Shibin el Kom,Egypt,EGY,North Africa and Middle East,North Africa and Middle East,30.59199913,30.89999749,43762,113,11.3,30,20,50,0.02,0.6,1.371,0.09,0.57,0.17,0.14,4
+3629,Asyut,Egypt,EGY,North Africa and Middle East,North Africa and Middle East,27.18997988,31.17994665,3081970,190,19.0,2510,1690,3620,0.03,75.3,2.443,0.1,0.56,0.18,0.15,4
+3690,Sohag,Egypt,EGY,North Africa and Middle East,North Africa and Middle East,26.55040651,31.70001827,5596379,185,18.5,4530,3040,6530,0.03,135.9,2.428,0.1,0.56,0.18,0.15,4
+3803,Harare,Zimbabwe,ZWE,Southern sub-saharan Africa,Sub-Saharan Africa,-17.81778969,31.04470943,1522809,36,3.6,480,270,710,0.02,9.6,0.63,0.09,0.22,0.13,0.52,7
+3903,Gaza,Israel,ISR,HI Western Europe,High-income,31.52999921,34.44501868,1254229,23,2.3,300,140,470,0.13,39.0,3.109,0.15,0.42,0.13,0.16,2
+4045,Amman,Jordan,JOR,North Africa and Middle East,North Africa and Middle East,31.95002525,35.93329993,2397342,42,4.2,520,280,770,0.06,31.2,1.301,0.06,0.56,0.17,0.14,4
+4054,Aleppo,Syria,SYR,North Africa and Middle East,North Africa and Middle East,36.22997072,37.1700203,1041288,45,4.5,380,200,570,0.02,7.6,0.73,0.05,0.75,0.12,0.06,4
+4414,Nairobi,Kenya,KEN,Eastern sub-saharan Africa,Sub-Saharan Africa,-1.283346742,36.81665686,3994642,15,1.5,520,200,910,0.01,5.2,0.13,0.08,0.24,0.18,0.5,7
+4720,Dar es Salaam,United Republic of Tanzania,TZA,Eastern sub-saharan Africa,Sub-Saharan Africa,-6.800012595,39.26834184,4896797,30,3.0,1420,770,2100,0.01,14.2,0.29,0.07,0.28,0.13,0.52,7
+4790,Baghdad,Iraq,IRQ,North Africa and Middle East,North Africa and Middle East,33.3386485,44.39386877,3307391,91,9.1,1580,960,2300,0.03,47.4,1.433,0.05,0.6,0.18,0.14,4
+5074,Chelyabinsk,Russia,RUS,Eastern Europe,"Central Europe, Eastern Europe, and Central Asia",55.15499127,61.43866817,729624,21,2.1,710,310,1150,0.04,28.4,3.892,0.04,0.63,0.25,0.04,1
+5119,Riyadh,Saudi Arabia,SAU,North Africa and Middle East,North Africa and Middle East,24.64083315,46.77274166,721117,280,28.0,290,210,400,0.05,14.5,2.011,0.06,0.51,0.18,0.2,4
+5137,Tehran,Iran,IRN,North Africa and Middle East,North Africa and Middle East,35.67194277,51.42434403,5152290,41,4.1,1700,920,2550,0.05,85.0,1.65,0.09,0.61,0.15,0.09,4
+5271,Ashgabat,Turkmenistan,TKM,Central Asia,"Central Europe, Eastern Europe, and Central Asia",37.94999493,58.38329911,581723,41,4.1,330,170,500,0.02,6.6,1.135,0.03,0.63,0.21,0.12,1
+5387,Tashkent,Uzbekistan,UZB,Central Asia,"Central Europe, Eastern Europe, and Central Asia",41.31170188,69.29493282,1636425,70,7.0,1190,690,1760,0.02,23.8,1.454,0.04,0.64,0.15,0.15,1
+5587,Karachi,Pakistan,PAK,South Asia,South Asia,24.86999229,66.99000891,9744357,111,11.1,7220,4650,10320,0.03,216.6,2.223,0.16,0.47,0.19,0.15,5
+5588,Almaty,Kazakhstan,KAZ,Central Asia,"Central Europe, Eastern Europe, and Central Asia",43.32498985,76.91503617,1254550,28,2.8,750,350,1180,0.04,30.0,2.391,0.1,0.61,0.2,0.05,1
+5625,Peshawar,Pakistan,PAK,South Asia,South Asia,34.00501609,71.53500281,3662941,66,6.6,2260,1350,3290,0.03,67.8,1.851,0.15,0.49,0.19,0.15,5
+5772,Rawalpindi,Pakistan,PAK,South Asia,South Asia,33.59997622,73.04002722,678345,59,5.9,400,240,590,0.03,12.0,1.769,0.15,0.49,0.19,0.14,5
+5877,Faisalabad,Pakistan,PAK,South Asia,South Asia,31.40998069,73.10999711,2944418,88,8.8,2000,1250,2870,0.03,60.0,2.038,0.15,0.48,0.19,0.15,5
+5956,Lahore,Pakistan,PAK,South Asia,South Asia,31.55997154,74.35002478,4792527,86,8.6,3240,2010,4660,0.03,97.2,2.028,0.15,0.48,0.19,0.15,5
+6190,Ludhiana,India,IND,South Asia,South Asia,30.92776206,75.87225745,419139,107,10.7,370,240,520,0.02,7.4,1.766,0.28,0.38,0.13,0.18,5
+6280,Surat,India,IND,South Asia,South Asia,21.19998374,72.84003943,4435033,73,7.3,3480,2170,4950,0.02,69.6,1.569,0.28,0.39,0.13,0.18,5
+6318,Chandigarh,India,IND,South Asia,South Asia,30.71999697,76.78000565,1177426,107,10.7,1050,680,1470,0.02,21.0,1.784,0.28,0.38,0.13,0.18,5
+6400,Mumbai,India,IND,South Asia,South Asia,19.01699038,72.8569893,19248808,68,6.8,14750,9060,21020,0.02,295.0,1.533,0.28,0.4,0.13,0.18,5
+6542,New Delhi,India,IND,South Asia,South Asia,28.60002301,77.19998002,20278798,153,15.3,20240,13720,28190,0.02,404.8,1.996,0.29,0.37,0.13,0.18,5
+6628,Pune,India,IND,South Asia,South Asia,18.53001752,73.85000362,4635523,62,6.2,3450,2090,4930,0.02,69.0,1.489,0.27,0.4,0.13,0.17,5
+6657,Meerut,India,IND,South Asia,South Asia,29.00041201,77.70000118,433517,128,12.8,410,270,570,0.02,8.2,1.892,0.29,0.38,0.13,0.18,5
+6795,Indore,India,IND,South Asia,South Asia,22.71505922,75.86502274,902940,66,6.6,680,420,970,0.02,13.6,1.506,0.27,0.4,0.13,0.17,5
+6875,Agra,India,IND,South Asia,South Asia,27.17042035,78.01502071,890986,130,13.0,850,570,1190,0.02,17.0,1.908,0.29,0.37,0.13,0.18,5
+7490,Lucknow,India,IND,South Asia,South Asia,26.85503908,80.91499874,1146471,141,14.1,1120,750,1560,0.02,22.4,1.954,0.29,0.37,0.13,0.18,5
+7518,Kochi,India,IND,South Asia,South Asia,10.01500755,76.22391557,1693206,32,3.2,960,500,1430,0.01,9.6,0.567,0.26,0.43,0.14,0.15,5
+7548,Nagpur,India,IND,South Asia,South Asia,21.16995974,79.08999385,1719285,68,6.8,1310,800,1870,0.02,26.2,1.524,0.28,0.4,0.13,0.18,5
+7599,Kollam,India,IND,South Asia,South Asia,8.900372741,76.56999263,1240886,27,2.7,650,320,990,0.01,6.5,0.524,0.25,0.45,0.14,0.15,5
+7648,Hyderabad,India,IND,South Asia,South Asia,17.39998313,78.47995357,7482405,52,5.2,5190,3050,7490,0.02,103.8,1.387,0.27,0.41,0.13,0.17,5
+7649,Coimbatore,India,IND,South Asia,South Asia,10.99996035,76.95002112,678997,36,3.6,400,220,600,0.02,8.0,1.178,0.26,0.43,0.14,0.16,5
+7703,Bangalore,India,IND,South Asia,South Asia,12.96999514,77.56000972,6508357,32,3.2,3690,1950,5530,0.01,36.9,0.567,0.26,0.43,0.14,0.15,5
+8162,Bhilai,India,IND,South Asia,South Asia,21.2166667,81.4333333,720816,96,9.6,610,390,860,0.02,12.2,1.693,0.28,0.39,0.13,0.18,5
+8434,Chennai,India,IND,South Asia,South Asia,13.08998781,80.27999874,8482336,40,4.0,5290,2940,7760,0.02,105.8,1.247,0.26,0.42,0.14,0.16,5
+8521,Kathmandu,Nepal,NPL,South Asia,South Asia,27.71669191,85.31664221,3466184,77,7.7,2350,1480,3320,0.02,47.0,1.356,0.28,0.36,0.14,0.2,5
+8619,Colombo,Sri Lanka,LKA,Southeast Asia,"Southeast Asia, East Asia, and Oceania",6.931965758,79.85775061,4431761,32,3.2,1640,830,2510,0.03,49.2,1.11,0.13,0.54,0.18,0.12,6
+8965,Vishakhapatnam,India,IND,South Asia,South Asia,17.73001467,83.30498205,1142924,48,4.8,770,450,1120,0.02,15.4,1.347,0.27,0.41,0.13,0.17,5
+9158,Dhanbad,India,IND,South Asia,South Asia,23.80039349,86.41998572,1312703,103,10.3,1160,760,1630,0.02,23.2,1.767,0.28,0.38,0.13,0.18,5
+9250,Asansol,India,IND,South Asia,South Asia,23.6833333,86.9833333,2616927,104,10.4,2320,1510,3250,0.02,46.4,1.773,0.28,0.38,0.13,0.18,5
+9342,Cuttack,India,IND,South Asia,South Asia,20.47000246,85.88994055,416710,64,6.4,310,190,450,0.02,6.2,1.488,0.27,0.4,0.13,0.17,5
+9612,Kolkata,India,IND,South Asia,South Asia,22.4949693,88.32467566,23102031,105,10.5,20510,13340,28740,0.02,410.2,1.776,0.28,0.38,0.13,0.18,5
+9953,Dhaka,Bangladesh,BGD,South Asia,South Asia,23.72305971,90.40857947,19734998,127,12.7,14160,9260,19760,0.08,1132.8,5.74,0.24,0.29,0.25,0.13,5
+10266,Chittagong,Bangladesh,BGD,South Asia,South Asia,22.32999229,91.79996741,3128949,76,7.6,1880,1140,2670,0.07,131.6,4.206,0.24,0.31,0.25,0.13,5
+10347,Xining,China,CHN,East Asia,"Southeast Asia, East Asia, and Oceania",36.6199986,101.7700048,967124,59,5.9,780,450,1140,0.13,101.4,10.485,0.25,0.3,0.28,0.05,6
+10434,Mandalay,Myanmar,MMR,Southeast Asia,"Southeast Asia, East Asia, and Oceania",21.96998842,96.08502885,1306492,63,6.3,660,400,930,0.11,72.6,5.557,0.22,0.2,0.28,0.19,6
+10467,Baotou,China,CHN,East Asia,"Southeast Asia, East Asia, and Oceania",40.65220725,109.8220198,1922960,59,5.9,1560,900,2280,0.13,202.8,10.546,0.25,0.3,0.28,0.05,6
+10518,Rangoon,Myanmar,MMR,Southeast Asia,"Southeast Asia, East Asia, and Oceania",16.7833541,96.16667761,4793486,57,5.7,2300,1370,3290,0.11,253.0,5.278,0.22,0.21,0.28,0.19,6
+10585,Chengdu,China,CHN,East Asia,"Southeast Asia, East Asia, and Oceania",30.67000002,104.0700195,8589619,70,7.0,7380,4380,10660,0.14,1033.2,12.028,0.25,0.29,0.27,0.05,6
+10776,Xian,China,CHN,East Asia,"Southeast Asia, East Asia, and Oceania",34.27502545,108.8949963,5472239,78,7.8,4920,2980,7050,0.14,688.8,12.587,0.25,0.29,0.27,0.05,6
+10800,Kunming,China,CHN,East Asia,"Southeast Asia, East Asia, and Oceania",25.06998008,102.6799751,2941082,36,3.6,1930,1010,2940,0.12,231.6,7.875,0.24,0.32,0.28,0.04,6
+10873,Taiyuan,China,CHN,East Asia,"Southeast Asia, East Asia, and Oceania",37.87501243,112.5450577,3284823,71,7.1,2840,1700,4100,0.14,397.6,12.104,0.25,0.29,0.27,0.05,6
+10935,Chongqing,China,CHN,East Asia,"Southeast Asia, East Asia, and Oceania",29.56497703,106.5949816,4721653,67,6.7,4010,2370,5800,0.14,561.4,11.89,0.25,0.29,0.27,0.05,6
+11054,Beijing,China,CHN,East Asia,"Southeast Asia, East Asia, and Oceania",39.92889223,116.3882857,19237005,85,8.5,17660,10810,25230,0.14,2472.4,12.852,0.25,0.28,0.27,0.05,6
+11065,Medan,Indonesia,IDN,Southeast Asia,"Southeast Asia, East Asia, and Oceania",3.579973978,98.65004024,2643856,26,2.6,980,460,1550,0.02,19.6,0.741,0.1,0.5,0.3,0.08,6
+11083,Bangkok,Thailand,THA,Southeast Asia,"Southeast Asia, East Asia, and Oceania",13.74999921,100.5166447,13162728,28,2.8,5310,2780,8080,0.11,584.1,4.438,0.16,0.28,0.18,0.27,6
+11093,Shijianzhuang,China,CHN,East Asia,"Southeast Asia, East Asia, and Oceania",38.05001467,114.4799784,3197377,110,11.0,3230,2060,4560,0.15,484.5,15.153,0.25,0.28,0.27,0.05,6
+11255,Luoyang,China,CHN,East Asia,"Southeast Asia, East Asia, and Oceania",34.67998781,112.4700752,1488515,64,6.4,1240,730,1800,0.13,161.2,10.83,0.25,0.29,0.27,0.05,6
+11319,Tianjin,China,CHN,East Asia,"Southeast Asia, East Asia, and Oceania",39.13002626,117.2000191,7966741,95,9.5,7700,4820,10910,0.15,1155.0,14.498,0.25,0.28,0.27,0.05,6
+11320,Handan,China,CHN,East Asia,"Southeast Asia, East Asia, and Oceania",36.5799752,114.4799784,1124017,94,9.4,1070,660,1520,0.14,149.8,13.327,0.25,0.28,0.27,0.05,6
+11337,Anyang,China,CHN,East Asia,"Southeast Asia, East Asia, and Oceania",36.07997988,114.3500122,1052561,81,8.1,960,580,1370,0.14,134.4,12.769,0.25,0.29,0.27,0.05,6
+11418,Tangshan,China,CHN,East Asia,"Southeast Asia, East Asia, and Oceania",39.62433718,118.194377,1634354,80,8.0,1460,880,2090,0.14,204.4,12.506,0.25,0.29,0.27,0.05,6
+11443,Zhengzhou,China,CHN,East Asia,"Southeast Asia, East Asia, and Oceania",34.75499615,113.6650927,4173328,84,8.4,3820,2330,5450,0.14,534.8,12.815,0.25,0.29,0.27,0.05,6
+11559,Hanoi,Vietnam,VNM,Southeast Asia,"Southeast Asia, East Asia, and Oceania",21.03332725,105.8500142,5691229,41,4.1,2890,1550,4340,0.15,433.5,7.617,0.15,0.29,0.3,0.1,6
+11563,Harbin,China,CHN,East Asia,"Southeast Asia, East Asia, and Oceania",45.74998395,126.6499849,4016640,80,8.0,3610,2190,5170,0.14,505.4,12.583,0.25,0.29,0.27,0.05,6
+11595,Xuchang,China,CHN,East Asia,"Southeast Asia, East Asia, and Oceania",34.02038983,113.8200187,556626,81,8.1,500,310,720,0.14,70.0,12.576,0.25,0.29,0.27,0.05,6
+11607,Kuala Lumpur,Malaysia,MYS,Southeast Asia,"Southeast Asia, East Asia, and Oceania",3.166665872,101.6999833,5477991,24,2.4,2120,1030,3290,0.05,106.0,1.935,0.08,0.49,0.15,0.23,6
+11704,Luohe,China,CHN,East Asia,"Southeast Asia, East Asia, and Oceania",33.57000388,114.02998,593977,80,8.0,540,330,770,0.14,75.6,12.728,0.25,0.29,0.27,0.05,6
+11758,Jinan,China,CHN,East Asia,"Southeast Asia, East Asia, and Oceania",36.67498232,116.9950187,3066122,69,6.9,2630,1560,3790,0.14,368.2,12.009,0.25,0.29,0.27,0.05,6
+11786,Changchun,China,CHN,East Asia,"Southeast Asia, East Asia, and Oceania",43.86500856,125.3399873,3260460,86,8.6,3040,1870,4330,0.14,425.6,13.053,0.25,0.28,0.27,0.05,6
+11824,Haiphong,Vietnam,VNM,Southeast Asia,"Southeast Asia, East Asia, and Oceania",20.83000633,106.6800927,932726,41,4.1,470,250,710,0.15,70.5,7.558,0.15,0.29,0.3,0.1,6
+11918,Shenyeng,China,CHN,East Asia,"Southeast Asia, East Asia, and Oceania",41.80497927,123.4499735,5388294,94,9.4,5180,3230,7350,0.15,777.0,14.42,0.25,0.28,0.27,0.05,6
+11939,Zibo,China,CHN,East Asia,"Southeast Asia, East Asia, and Oceania",36.79998761,118.049993,1359536,73,7.3,1180,700,1700,0.14,165.2,12.151,0.25,0.29,0.27,0.05,6
+11980,Anshan,China,CHN,East Asia,"Southeast Asia, East Asia, and Oceania",41.11502138,122.9400305,1450632,90,9.0,1370,850,1950,0.14,191.8,13.222,0.25,0.28,0.27,0.05,6
+12079,Phnom Penh,Cambodia,KHM,Southeast Asia,"Southeast Asia, East Asia, and Oceania",11.55003013,104.9166345,1679816,34,3.4,650,330,980,0.05,32.5,1.935,0.08,0.26,0.26,0.34,6
+12102,Singapore,Singapore,SGP,HI Asia Pacific,High-income,1.293033466,103.8558207,6480068,28,2.8,2290,1200,3460,0.12,274.8,4.241,0.07,0.37,0.1,0.34,2
+12175,Dalian,China,CHN,East Asia,"Southeast Asia, East Asia, and Oceania",38.92283839,121.6298308,3168082,65,6.5,2650,1550,3850,0.13,344.5,10.874,0.25,0.29,0.27,0.05,6
+12200,Wuhan,China,CHN,East Asia,"Southeast Asia, East Asia, and Oceania",30.58003135,114.270017,7011138,88,8.8,6590,4070,9370,0.14,922.6,13.159,0.25,0.28,0.27,0.05,6
+12270,Linyi,China,CHN,East Asia,"Southeast Asia, East Asia, and Oceania",35.07998924,118.329976,1355776,75,7.5,1190,720,1720,0.14,166.6,12.288,0.25,0.29,0.27,0.05,6
+12426,Yantai,China,CHN,East Asia,"Southeast Asia, East Asia, and Oceania",37.53040814,121.4000211,942631,49,4.9,700,390,1040,0.13,91.0,9.654,0.24,0.3,0.28,0.05,6
+12433,Bandar Lampung,Indonesia,IDN,Southeast Asia,"Southeast Asia, East Asia, and Oceania",-5.430018698,105.2699979,571646,20,2.0,190,80,310,0.02,3.8,0.665,0.1,0.51,0.3,0.07,6
+12481,Qingdao,China,CHN,East Asia,"Southeast Asia, East Asia, and Oceania",36.08997927,120.3300089,3518556,62,6.2,2890,1680,4210,0.13,375.7,10.678,0.25,0.3,0.27,0.05,6
+12519,Ho Chi Minh City,Vietnam,VNM,Southeast Asia,"Southeast Asia, East Asia, and Oceania",10.78002545,106.6950272,10179303,26,2.6,4230,2020,6740,0.13,549.9,5.402,0.15,0.31,0.32,0.1,6
+12584,Jakarta,Indonesia,IDN,Southeast Asia,"Southeast Asia, East Asia, and Oceania",-6.174417705,106.8294376,29136267,22,2.2,10060,4470,16200,0.02,201.2,0.691,0.1,0.51,0.3,0.07,6
+12587,Zhanjiang,China,CHN,East Asia,"Southeast Asia, East Asia, and Oceania",21.19998374,110.3800219,867322,32,3.2,550,280,840,0.11,60.5,6.975,0.24,0.32,0.28,0.04,6
+12769,Nanchang,China,CHN,East Asia,"Southeast Asia, East Asia, and Oceania",28.67999229,115.8799963,2950393,56,5.6,2330,1330,3420,0.13,302.9,10.266,0.25,0.3,0.28,0.05,6
+12804,Bandung,Indonesia,IDN,Southeast Asia,"Southeast Asia, East Asia, and Oceania",-6.950029278,107.5700126,5067836,21,2.1,1720,750,2780,0.02,34.4,0.679,0.1,0.51,0.3,0.07,6
+12812,Nanjing,China,CHN,East Asia,"Southeast Asia, East Asia, and Oceania",32.05001914,118.7799743,6033823,87,8.7,5590,3430,7970,0.14,782.6,12.97,0.25,0.28,0.27,0.05,6
+12827,Guangzhou,China,CHN,East Asia,"Southeast Asia, East Asia, and Oceania",23.1449813,113.3250101,41513496,48,4.8,30530,16840,45340,0.12,3663.6,8.825,0.24,0.31,0.28,0.05,6
+12881,Tasikmalaya,Indonesia,IDN,Southeast Asia,"Southeast Asia, East Asia, and Oceania",-7.325406882,108.2146761,686365,17,1.7,210,90,360,0.02,4.2,0.612,0.1,0.52,0.3,0.07,6
+12903,Zhenjiang,China,CHN,East Asia,"Southeast Asia, East Asia, and Oceania",32.21998293,119.4300122,723312,80,8.0,660,400,940,0.14,92.4,12.775,0.25,0.29,0.27,0.05,6
+12904,Cirebon,Indonesia,IDN,Southeast Asia,"Southeast Asia, East Asia, and Oceania",-6.733298321,108.5666442,1138361,21,2.1,390,170,630,0.02,7.8,0.685,0.1,0.51,0.3,0.07,6
+12992,Wuxi,China,CHN,East Asia,"Southeast Asia, East Asia, and Oceania",31.57999615,120.2999849,11019872,81,8.1,9990,6080,14290,0.14,1398.6,12.692,0.25,0.29,0.27,0.05,6
+12998,Tegal,Indonesia,IDN,Southeast Asia,"Southeast Asia, East Asia, and Oceania",-6.869569073,109.1199955,1082117,20,2.0,360,150,580,0.02,7.2,0.665,0.1,0.51,0.3,0.07,6
+13037,Hong Kong,China,CHN,East Asia,"Southeast Asia, East Asia, and Oceania",22.3049809,114.1850093,5080813,34,3.4,3280,1700,5010,0.11,360.8,7.101,0.24,0.32,0.28,0.04,6
+13055,Pakalongan,Indonesia,IDN,Southeast Asia,"Southeast Asia, East Asia, and Oceania",-6.8795943,109.6700394,536190,19,1.9,180,70,290,0.02,3.6,0.671,0.1,0.51,0.3,0.07,6
+13121,Semarang,Indonesia,IDN,Southeast Asia,"Southeast Asia, East Asia, and Oceania",-6.966617412,110.4200195,2651010,19,1.9,860,370,1420,0.02,17.2,0.649,0.1,0.51,0.3,0.07,6
+13124,Hangzhou,China,CHN,East Asia,"Southeast Asia, East Asia, and Oceania",30.24997398,120.1700187,7171980,66,6.6,5980,3500,8690,0.13,777.4,10.839,0.25,0.29,0.27,0.05,6
+13127,Seoul,"Korea, South",KOR,HI Asia Pacific,High-income,37.5663491,126.999731,19707253,33,3.3,6920,3680,10530,0.2,1384.0,7.023,0.13,0.26,0.25,0.15,2
+13131,Surakarta,Indonesia,IDN,Southeast Asia,"Southeast Asia, East Asia, and Oceania",-7.564978822,110.8250077,4286203,19,1.9,1380,580,2280,0.02,27.6,0.644,0.1,0.52,0.3,0.07,6
+13141,Shanghai,China,CHN,East Asia,"Southeast Asia, East Asia, and Oceania",31.21645245,121.4365047,23922481,76,7.6,21190,12760,30430,0.14,2966.6,12.401,0.25,0.29,0.27,0.05,6
+13174,Shantou,China,CHN,East Asia,"Southeast Asia, East Asia, and Oceania",23.37000633,116.6700256,10279599,41,4.1,7080,3780,10650,0.12,849.6,8.265,0.24,0.31,0.28,0.05,6
+13270,Ningbo,China,CHN,East Asia,"Southeast Asia, East Asia, and Oceania",29.87997072,121.5500378,2468291,54,5.4,1890,1060,2790,0.13,245.7,9.954,0.25,0.3,0.28,0.05,6
+13301,Fuzhou,China,CHN,East Asia,"Southeast Asia, East Asia, and Oceania",26.07999595,119.3000459,3054165,35,3.5,2000,1040,3040,0.12,240.0,7.858,0.24,0.32,0.28,0.04,6
+13307,Surabaya,Indonesia,IDN,Southeast Asia,"Southeast Asia, East Asia, and Oceania",-7.249235821,112.7508333,6096706,20,2.0,2020,870,3300,0.02,40.4,0.663,0.1,0.51,0.3,0.07,6
+13313,Quanzhou,China,CHN,East Asia,"Southeast Asia, East Asia, and Oceania",24.9000163,118.5799865,4239856,38,3.8,2800,1470,4260,0.12,336.0,7.925,0.24,0.32,0.28,0.04,6
+13318,Wenzhou,China,CHN,East Asia,"Southeast Asia, East Asia, and Oceania",28.0199809,120.6500927,5402234,45,4.5,3870,2110,5780,0.12,464.4,8.596,0.24,0.31,0.28,0.05,6
+13349,Gwangju,"Korea, South",KOR,HI Asia Pacific,High-income,35.1709656,126.9104341,688078,33,3.3,240,130,370,0.2,48.0,6.976,0.13,0.26,0.25,0.15,2
+13350,Jiaojing,China,CHN,East Asia,"Southeast Asia, East Asia, and Oceania",28.6804057,121.4499922,1882974,45,4.5,1350,730,2010,0.12,162.0,8.603,0.24,0.31,0.28,0.05,6
+13406,Busan,"Korea, South",KOR,HI Asia Pacific,High-income,35.09505292,129.0100476,2886273,26,2.6,900,450,1420,0.19,171.0,5.925,0.12,0.28,0.26,0.15,2
+13417,Taichung,Taiwan,TWN,East Asia,"Southeast Asia, East Asia, and Oceania",24.15207745,120.681667,2348163,32,3.2,990,530,1490,0.16,158.4,6.746,0.18,0.3,0.16,0.21,6
+13423,Taipei,Taiwan,TWN,East Asia,"Southeast Asia, East Asia, and Oceania",25.03583333,121.5683333,7381592,32,3.2,3190,1740,4770,0.16,510.4,6.914,0.18,0.3,0.16,0.21,6
+13434,Denpasar,Indonesia,IDN,Southeast Asia,"Southeast Asia, East Asia, and Oceania",-8.650028871,115.2199849,1449437,17,1.7,450,180,750,0.02,9.0,0.621,0.1,0.52,0.3,0.07,6
+13468,Fukuoka,Japan,JPN,HI Asia Pacific,High-income,33.59501528,130.4100138,1373347,17,1.7,580,250,980,0.13,75.4,5.49,0.1,0.31,0.19,0.27,2
+13469,Kitakyushu,Japan,JPN,HI Asia Pacific,High-income,33.87039899,130.8200146,643103,15,1.5,250,100,440,0.13,32.5,5.054,0.1,0.32,0.19,0.26,2
+13527,Angeles,Philippines,PHL,Southeast Asia,"Southeast Asia, East Asia, and Oceania",15.14505617,120.5450862,1091729,28,2.8,510,260,770,0.04,20.4,1.869,0.09,0.4,0.2,0.27,6
+13542,Manila,Philippines,PHL,Southeast Asia,"Southeast Asia, East Asia, and Oceania",14.60415895,120.9822172,21726284,33,3.3,10800,5820,16020,0.04,432.0,1.988,0.1,0.39,0.2,0.28,6
+13577,Osaka,Japan,JPN,HI Asia Pacific,High-income,34.75003522,135.4601448,12244199,16,1.6,4920,2040,8470,0.13,639.6,5.224,0.1,0.32,0.19,0.27,2
+13644,Nagoya,Japan,JPN,HI Asia Pacific,High-income,35.15499758,136.9149914,6482133,15,1.5,2550,1040,4430,0.13,331.5,5.114,0.1,0.32,0.19,0.26,2
+13690,Maebashi,Japan,JPN,HI Asia Pacific,High-income,36.39269981,139.0726892,798436,14,1.4,300,120,530,0.12,36.0,4.509,0.1,0.33,0.19,0.26,2
+13701,Tokyo,Japan,JPN,HI Asia Pacific,High-income,35.68501691,139.7514074,31110910,15,1.5,11980,4790,21000,0.12,1437.6,4.621,0.1,0.33,0.19,0.26,2
+13730,Cebu,Philippines,PHL,Southeast Asia,"Southeast Asia, East Asia, and Oceania",10.31997601,123.9000752,2424299,23,2.3,1050,510,1630,0.04,42.0,1.732,0.09,0.4,0.2,0.26,6
+13776,Melbourne,Australia,AUS,HI Australasia,High-income,-37.82003131,144.9750162,3396570,7,0.7,530,130,1130,0.07,37.1,1.092,0.16,0.53,0.17,0.06,2
+13793,Sydney,Australia,AUS,HI Australasia,High-income,-33.92001097,151.1851798,3840730,7,0.7,590,140,1260,0.07,41.3,1.075,0.16,0.53,0.17,0.06,2
