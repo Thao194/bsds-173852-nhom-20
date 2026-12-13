@@ -37,7 +37,7 @@ data/processed/Du_lieu_PM25_UngThuPhoi_250_ThanhPho_SPSS.csv (250 x 22)
    ├──▶ [notebooks/02_eda.ipynb]        ──▶ Bảng 1–2, phát hiện ngoại lai, Hình 1–3 (reports/figures/)
    │
    └──▶ [notebooks/03_inference.ipynb]  ──▶ 95% CI, OLS, chẩn đoán giả định, Bootstrap, HC3, độ nhạy, Hình 4–5
-                                        ──▶ Đối chiếu bằng chứng (claims/CLAIM_REGISTER.md) & Báo cáo (reports/final_report.md)
+                                        ──▶ Đối chiếu bằng chứng (claims/CLAIM_REGISTER.md) & Báo cáo (reports/Bao_cao_CK_PM25.pdf)
 ```
 
 ### Cấu trúc thư mục chuẩn (7 thư mục)
@@ -46,7 +46,7 @@ data/processed/Du_lieu_PM25_UngThuPhoi_250_ThanhPho_SPSS.csv (250 x 22)
 * `notebooks/`: 3 Jupyter Notebook thực thi tuần tự (`01_cleaning.ipynb` -> `02_eda.ipynb` -> `03_inference.ipynb`) với `SEED = 42`.
 * `prompts/`: Nhật ký sử dụng AI (`PROMPT_LOG.md`).
 * `claims/`: Sổ đăng ký tuyên bố khoa học gắn với bằng chứng ([`claim_register.csv`](claims/claim_register.csv), xem quy ước tại [`claims/README.md`](claims/README.md)).
-* `reports/`: Báo cáo cuối kỳ (`final_report.md`), báo cáo tiến độ (`progress/M1..M4.md`), biểu đồ (`figures/`), slide (`slides/`), mẫu case study (`case_study/`).
+* `reports/`: Báo cáo cuối kỳ (`Bao_cao_CK_PM25.pdf`), tài liệu tham khảo (`tai_lieu_tham_khao.xlsx`), báo cáo tiến độ (`progress/M1..M4.md`), biểu đồ (`figures/`), slide (`slides/`), mẫu case study (`case_study/`).
 * `releases/`: Ghi chú phát hành các phiên bản chính thức (`v1.0.0.md`).
 
 ---
