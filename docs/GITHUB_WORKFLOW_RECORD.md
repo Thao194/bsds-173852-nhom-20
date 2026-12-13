@@ -132,8 +132,8 @@ Kết quả `run.py check` đầy đủ:
 
 ## 6. Ghi chú về thời gian
 
-- Ngày giờ author/committer của 18 commit tính năng và commit nền được đặt theo
-  mốc thời gian làm việc do nhóm xác nhận: từ `19:00` ngày `12/12/2026` đến
+- Ngày giờ author/committer của 18 commit (commit nền và 17 commit tính năng)
+  được đặt theo mốc thời gian làm việc do nhóm xác nhận: từ `19:00` ngày `12/12/2026` đến
   `21:09` ngày `13/12/2026`, cách nhau khoảng `20` phút, tập trung vào buổi tối.
 - Thời điểm tạo PR và merge là thời điểm thực tế trên GitHub: tối `13/12/2026`
   (sau `22:00`, giờ Việt Nam). Các mốc này không được chỉnh sửa.
